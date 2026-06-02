@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+
+# Logs
+*.log
+
+# SQLite
+*.db
+
+# Build
+dist/
+build/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
